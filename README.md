@@ -1,4 +1,4 @@
-﻿# CIA Career Intelligence Module
+# CIA Career Intelligence Module
 
 Standalone Laravel package (`cynaris/cia-career-intelligence`) featuring Job Market Analysis, Skill Gap Checker, AI Resume Analyser, and Groq-Powered 4-Week Career Recommendations.
 
