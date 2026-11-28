@@ -1,0 +1,25 @@
+﻿{
+    "name": "cynaris/cia-career-intelligence",
+    "description": "Standalone Laravel package for AI-powered job market analysis, skill gap checker, resume analyser, and Groq career recommendations.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Cynaris\\CareerIntelligence\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0",
+        "illuminate/routing": "^10.0|^11.0|^12.0",
+        "illuminate/view": "^10.0|^11.0|^12.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Cynaris\\CareerIntelligence\\CareerIntelligenceServiceProvider"
+            ]
+        }
+    }
+}
